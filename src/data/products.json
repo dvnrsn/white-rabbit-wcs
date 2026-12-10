@@ -2191,7 +2191,7 @@
         "size": "2XL",
         "color": "Antique Denim",
         "price": "35.00",
-        "inStock": false,
+        "inStock": true,
         "previewUrl": "https://images-api.printify.com/mockup/6a3dd89d29e5b8cbf30b158c/99989/96004/wrs-og-logo-back-crop.jpg?camera_label=front",
         "backPreviewUrl": "https://images-api.printify.com/mockup/6a3dd89d29e5b8cbf30b158c/99989/99665/wrs-og-logo-back-crop.jpg?camera_label=back"
       },
@@ -3065,7 +3065,7 @@
         "size": "2XL",
         "color": "Antique Denim",
         "price": "35.00",
-        "inStock": false,
+        "inStock": true,
         "previewUrl": "https://images-api.printify.com/mockup/6a234821afc612eee001b1d4/99989/96004/wrs-og-logo-front-crop.jpg?camera_label=front",
         "backPreviewUrl": "https://images-api.printify.com/mockup/6a234821afc612eee001b1d4/99989/99665/wrs-og-logo-front-crop.jpg?camera_label=back"
       },
@@ -3098,53 +3098,6 @@
         "inStock": true,
         "previewUrl": "https://images-api.printify.com/mockup/6a234821afc612eee001b1d4/99993/96004/wrs-og-logo-front-crop.jpg?camera_label=front",
         "backPreviewUrl": "https://images-api.printify.com/mockup/6a234821afc612eee001b1d4/99993/99665/wrs-og-logo-front-crop.jpg?camera_label=back"
-      }
-    ]
-  },
-  {
-    "id": "6a092ca89f8684947c0e7eb5",
-    "name": "White Rabbit Scrunchie",
-    "description": "All-time favorite, the scrunchie, is now ready to help you follow the white rabbit. 100% made with supremely soft jersey-knit fabric for a comfortable feel with no pulling. Soft and stretchy, each scrunchie comes with added elastic for extra support..: 100% Polyester jersey knit fabric.: One size: 4&#39;&#39; × 4&#39;&#39; (10.16cm × 10.16cm ).: All over print.: Elastic band inside.: White thread color",
-    "thumbnailUrl": "https://images-api.printify.com/mockup/6a092ca89f8684947c0e7eb5/82840/55476/white-rabbit-scrunchie.jpg?camera_label=front",
-    "images": [
-      {
-        "src": "https://images-api.printify.com/mockup/6a092ca89f8684947c0e7eb5/82840/55476/white-rabbit-scrunchie.jpg?camera_label=front",
-        "position": "front",
-        "variantIds": [
-          82840
-        ]
-      },
-      {
-        "src": "https://images-api.printify.com/mockup/6a092ca89f8684947c0e7eb5/82840/58732/white-rabbit-scrunchie.jpg?camera_label=back",
-        "position": "back",
-        "variantIds": [
-          82840
-        ]
-      },
-      {
-        "src": "https://images-api.printify.com/mockup/6a092ca89f8684947c0e7eb5/82840/55755/white-rabbit-scrunchie.jpg?camera_label=context-1",
-        "position": "context-1",
-        "variantIds": [
-          82840
-        ]
-      },
-      {
-        "src": "https://images-api.printify.com/mockup/6a092ca89f8684947c0e7eb5/82840/55851/white-rabbit-scrunchie.jpg?camera_label=context-2",
-        "position": "context-2",
-        "variantIds": [
-          82840
-        ]
-      }
-    ],
-    "variants": [
-      {
-        "id": 82840,
-        "name": "White Rabbit Scrunchie / 4'' × 4''",
-        "size": "4'' × 4''",
-        "color": "",
-        "price": "16.00",
-        "inStock": true,
-        "previewUrl": "https://images-api.printify.com/mockup/6a092ca89f8684947c0e7eb5/82840/55476/white-rabbit-scrunchie.jpg?camera_label=front"
       }
     ]
   },
@@ -22116,7 +22069,7 @@
         "size": "XL",
         "color": "Dark Olive",
         "price": "30.00",
-        "inStock": false,
+        "inStock": true,
         "previewUrl": "https://images-api.printify.com/mockup/69f3d8634da671d6620487fe/64311/102044/follow-nivens-tee.jpg?camera_label=front-2",
         "backPreviewUrl": "https://images-api.printify.com/mockup/69f3d8634da671d6620487fe/64311/102045/follow-nivens-tee.jpg?camera_label=back-2"
       },
