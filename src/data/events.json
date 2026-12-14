@@ -34,22 +34,6 @@
       "rrule": "FREQ=WEEKLY"
     },
     {
-      "id": "insf8g5fkh3ehaflo5sg0ih686",
-      "title": "Westie Movement Lab - Stage 12 West",
-      "description": "Let's cook in the Westie Movement Lab! \nWeekly WCS Social Dance at \"Jolie's Secret\" (Stage 12 West, Mesa).\n\n7:00 pm - Beginner/Intermediate Lesson ($10)\n8:00 pm - Spotlight Practice (Free with paid entry)\n8:30 pm - Social ($10)\n($15 for both - Cash/Zelle/Venmo) \n\nHappy Hour 8:00-9:00pm",
-      "startTime": "19:00",
-      "endTime": "00:00",
-      "venue": "\"Jolie's Secret\" Speakeasy at Stage 12 West",
-      "address": "Stage 12 West, 12 W Main St, Mesa, AZ 85201, USA",
-      "city": "Phoenix",
-      "price": "$10",
-      "level": "",
-      "type": "social",
-      "organizer": "Joe Herrington & Drew Mitchell",
-      "dtstart": "2026-11-03",
-      "rrule": "FREQ=WEEKLY;WKST=SU;BYDAY=TU"
-    },
-    {
       "id": "01el1qvjkjuaptaflsbahp0hbh",
       "title": "GPSDC Sunday Special! ",
       "description": "No Lesson - $15 Social Only 6:30 - 9:30pm \nNRG Ballroom Tempe, AZ",
@@ -365,6 +349,22 @@
         "2026-12-25",
         "2027-01-01"
       ]
+    },
+    {
+      "id": "insf8g5fkh3ehaflo5sg0ih686",
+      "title": "Westie Movement Lab - Stage 12 West",
+      "description": "Let's cook in the Westie Movement Lab! \nWeekly WCS Social Dance at \"Jolie's Secret\" (Stage 12 West, Mesa).\n\n7:00 pm - Beginner/Intermediate Lesson ($10)\n8:00 pm - Spotlight Practice (Free with paid entry)\n8:30 pm - Social ($10)\n($15 for both - Cash/Zelle/Venmo) \n\nHappy Hour 8:00-9:00pm",
+      "startTime": "19:00",
+      "endTime": "00:00",
+      "venue": "\"Jolie's Secret\" Speakeasy at Stage 12 West",
+      "address": "Stage 12 West, 12 W Main St, Mesa, AZ 85201, USA",
+      "city": "Phoenix",
+      "price": "$10",
+      "level": "",
+      "type": "social",
+      "organizer": "Joe Herrington & Drew Mitchell",
+      "dtstart": "2026-11-03",
+      "rrule": "FREQ=WEEKLY;WKST=SU;UNTIL=20261215T065959Z;BYDAY=TU"
     }
   ],
   "single": [
@@ -495,6 +495,22 @@
       "organizer": "Mike Gadberry",
       "website": "https://desertcityswing.com/",
       "date": "2027-01-01"
+    },
+    {
+      "id": "41tbu6t7r7ng6hvodoe16kn8gs",
+      "title": "White Rabbit: 123",
+      "description": "Details TBA",
+      "startTime": "20:00",
+      "endTime": "01:00",
+      "venue": "Creative Dance Collective",
+      "address": "Creative Dance Collective, 2107 W Guadalupe Rd, Mesa, AZ 85202, USA",
+      "city": "Phoenix",
+      "price": "Free",
+      "level": "",
+      "type": "social",
+      "organizer": "The White Rabbit Society",
+      "website": "https://whiterabbitwcs.com/",
+      "date": "2027-01-23"
     }
   ]
 }
