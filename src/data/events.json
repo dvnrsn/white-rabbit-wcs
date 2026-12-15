@@ -1,23 +1,6 @@
 {
   "recurring": [
     {
-      "id": "51u3h3gmnaki7og5ua1k7jn3h1",
-      "title": "Swing Takeover",
-      "description": "Country and West Coast Swing!\n\n7pm - Choose Between:\n<ul><li>Beginner West Coast Swing with Robert & Tina</li><li>Beginner Progressive 2-Step with Brigette & Friends</li></ul>\n\n7:30pm - Choose Between:\n<ul><li>Intermediate West Coast Swing with Robert and Corrine</li><li>Intermediate 2-Step with Brigette & Friends</li></ul>\n\n8-10pm - Social dance\n\nEntire evening is only $15\nSocial dance only $10",
-      "startTime": "19:00",
-      "endTime": "22:00",
-      "venue": "NRG Ballroom",
-      "address": "NRG Ballroom, 931 E Elliot Rd # 101, Tempe, AZ 85284, USA",
-      "city": "Phoenix",
-      "price": "$15 ($10 Social Only)",
-      "level": "",
-      "type": "social",
-      "organizer": "Robert Campos",
-      "website": "https://www.instagram.com/wcstribe/",
-      "dtstart": "2026-03-31",
-      "rrule": "FREQ=WEEKLY;BYDAY=TU"
-    },
-    {
       "id": "okfh3v22e1fv6k4esei98f36rs",
       "title": "🤠 Fridays @ the Warehouse",
       "description": "We’re turning the Warehouse Event Center is turning into a full country dance night with lessons, social dancing, great music, a food truck, local vendors, drinks, and plenty of room to dance.\n\nNO experience necessary\n\nGrab your friends, throw on your boots, and come be part of Prescott’s new hottest dance event!\n\nWhether you are coming to learn, dance, shop, grab some food, meet new people, or just enjoy the atmosphere, this is the place to be.\n\n📌 The Warehouse Event Center\n5880 N Prairie Ln\nPrescott Valley, AZ 86314\nhttps://maps.app.goo.gl/ukfwpF7zgXs51jdU7?g_st=ic\n \nFridays\n18+\nDoors open at 6pm\nLine dance lessons at 6:30pm\nPartner dance lessons at 7pm\nOpen floor 7:45pm-midnight…ish😉\n\nPrescott nightlife just got a whole lot more exciting 🤩 Come dance with us!",
@@ -84,22 +67,6 @@
       "organizer": "Gabe Sebastian",
       "dtstart": "2026-08-05",
       "rrule": "FREQ=WEEKLY;UNTIL=20261126T022959Z;BYDAY=WE"
-    },
-    {
-      "id": "g5e8gtd2o3o5q6lcdopdcv4b4g",
-      "title": "WCS Wednesdays at Nomad's – Krista Young & Adrian Paez",
-      "description": "West Coast Swing Lessons! \n\nBeginner Lesson: 7:30pm\nIntermediate Lesson: 8pm\nSocial Dance: 9pm",
-      "startTime": "19:30",
-      "endTime": "00:00",
-      "venue": "Country Nomads",
-      "address": "Country Nomads, 835 E Southern Ave, Mesa, AZ 85204, USA",
-      "city": "Phoenix",
-      "price": "$15",
-      "level": "",
-      "type": "class",
-      "organizer": "Krista Young and Adrian Paez (Westie Movement Lab supporting)",
-      "dtstart": "2026-11-25",
-      "rrule": "FREQ=WEEKLY;BYDAY=WE"
     },
     {
       "id": "16fjk6ap6quka0705mbem7eeik",
@@ -171,23 +138,6 @@
       "exdates": [
         "2026-11-26"
       ]
-    },
-    {
-      "id": "vgf3mk48us52lec3ijnar4qpc8",
-      "title": "Scootin' Boots",
-      "description": "Beginner Lesson: 6:30 - 7:15pm\nBeyond the Basics Lesson: 7:15 - 8:00 PM\n\nOpen Dancing: 8:00 - 10:00 PM\nCombined dance with Traditional Country",
-      "startTime": "18:30",
-      "endTime": "22:00",
-      "venue": "Scootin' Boots Dance Hall, 515 N Stapley Dr, Mesa, AZ 85203, USA",
-      "address": "Scootin' Boots Dance Hall, 515 N Stapley Dr, Mesa, AZ 85203, USA",
-      "city": "Phoenix",
-      "price": "$10 per person",
-      "level": "",
-      "type": "social",
-      "organizer": "Scootin' Boots Dance Hall",
-      "website": "https://www.scootinboots.com/",
-      "dtstart": "2026-11-26",
-      "rrule": "FREQ=WEEKLY;BYDAY=TH"
     },
     {
       "id": "c132hsct1ocf3f1lugqjq2hda0",
@@ -275,23 +225,6 @@
       "rrule": "FREQ=WEEKLY;UNTIL=20261128T015959Z;BYDAY=FR"
     },
     {
-      "id": "4dda2as4foq9fq7glh552cb0f4",
-      "title": "Invictus WCS Wednesdays",
-      "description": "West Coast Swing Lesson & Social Dance!\n\nLesson: 7:00 - 8:00pm with Burgundy Weathersbee\nSocial Dance: 8:00 - 10:00pm",
-      "startTime": "19:00",
-      "endTime": "22:00",
-      "venue": "Invictus Dancesport",
-      "address": "Invictus Dancesport, 1980 W River Rd Ste 140, Tucson, AZ 85704, USA",
-      "city": "Tucson",
-      "price": "$10 (organizer form) or $20 (studio page) — confirm before going",
-      "level": "",
-      "type": "social",
-      "organizer": "Invictus Dancesport",
-      "website": "https://invictusdancesport.com/group-classes",
-      "dtstart": "2026-11-25",
-      "rrule": "FREQ=WEEKLY;BYDAY=WE"
-    },
-    {
       "id": "t1v4irk0s3b4te25vo64jg87oc",
       "title": "Shall We Dance Country Rain",
       "description": "Country and West Coast Swing!\n\nBeginner Lesson: 7 - 8pm with Laina (Small Ballroom)\nIntermediate Lesson: 7 - 8pm with Mona (Main Ballroom)\nOpen Dancing: 8:00 - 10:30pm",
@@ -365,6 +298,97 @@
       "organizer": "Joe Herrington & Drew Mitchell",
       "dtstart": "2026-11-03",
       "rrule": "FREQ=WEEKLY;WKST=SU;UNTIL=20261215T065959Z;BYDAY=TU"
+    },
+    {
+      "id": "4dda2as4foq9fq7glh552cb0f4",
+      "title": "Invictus WCS Wednesdays",
+      "description": "West Coast Swing Lesson & Social Dance!\n\nLesson: 7:00 - 8:00pm with Burgundy Weathersbee\nSocial Dance: 8:00 - 10:00pm",
+      "startTime": "19:00",
+      "endTime": "22:00",
+      "venue": "Invictus Dancesport",
+      "address": "Invictus Dancesport, 1980 W River Rd Ste 140, Tucson, AZ 85704, USA",
+      "city": "Tucson",
+      "price": "$10 (organizer form) or $20 (studio page) — confirm before going",
+      "level": "",
+      "type": "social",
+      "organizer": "Invictus Dancesport",
+      "website": "https://invictusdancesport.com/group-classes",
+      "dtstart": "2026-11-25",
+      "rrule": "FREQ=WEEKLY;BYDAY=WE",
+      "exdates": [
+        "2026-12-23",
+        "2026-12-30"
+      ]
+    },
+    {
+      "id": "vgf3mk48us52lec3ijnar4qpc8",
+      "title": "Scootin' Boots",
+      "description": "Beginner Lesson: 6:30 - 7:15pm\nBeyond the Basics Lesson: 7:15 - 8:00 PM\n\nOpen Dancing: 8:00 - 10:00 PM\nCombined dance with Traditional Country",
+      "startTime": "18:30",
+      "endTime": "22:00",
+      "venue": "Scootin' Boots Dance Hall, 515 N Stapley Dr, Mesa, AZ 85203, USA",
+      "address": "Scootin' Boots Dance Hall, 515 N Stapley Dr, Mesa, AZ 85203, USA",
+      "city": "Phoenix",
+      "price": "$10 per person",
+      "level": "",
+      "type": "social",
+      "organizer": "Scootin' Boots Dance Hall",
+      "website": "https://www.scootinboots.com/",
+      "dtstart": "2026-11-26",
+      "rrule": "FREQ=WEEKLY;BYDAY=TH",
+      "exdates": [
+        "2026-12-24",
+        "2026-12-31"
+      ]
+    },
+    {
+      "id": "51u3h3gmnaki7og5ua1k7jn3h1",
+      "title": "Tuesday Country and WCS Takeover",
+      "description": "Country and West Coast Swing!\n\n7pm - Choose Between:\n<ul><li>Beginner West Coast Swing with Robert & Tina</li><li>Beginner Progressive 2-Step with Brigette & Friends</li></ul>\n\n7:30pm - Choose Between:\n<ul><li>Intermediate West Coast Swing with Robert and Corrine</li><li>Intermediate 2-Step with Brigette & Friends</li></ul>\n\n8-10pm - Social dance\n\nEntire evening is only $15\nSocial dance only $10",
+      "startTime": "19:00",
+      "endTime": "22:00",
+      "venue": "NRG Ballroom",
+      "address": "NRG Ballroom, 931 E Elliot Rd # 101, Tempe, AZ 85284, USA",
+      "city": "Phoenix",
+      "price": "$15 ($10 Social Only)",
+      "level": "",
+      "type": "social",
+      "organizer": "Robert Campos",
+      "website": "https://www.instagram.com/wcstribe/",
+      "dtstart": "2026-03-31",
+      "rrule": "FREQ=WEEKLY;BYDAY=TU"
+    },
+    {
+      "id": "4h43b778r1fq129q1qne10p3ao",
+      "title": "Westie Movement Lab at Jolie's Secret",
+      "description": "Let's cook in the Westie Movement Lab! \nWeekly WCS Social Dance at \"Jolie's Secret\" (Stage 12 West, Mesa).\n\n7:00 pm - Beginner/Intermediate Lesson ($10)\n8:00 pm - Spotlight Practice (Free with paid entry)\n8:30 pm - Social ($10)\n($15 for both - Cash/Zelle/Venmo) \n\nHappy Hour 8:00-9:00pm",
+      "startTime": "19:00",
+      "endTime": "00:00",
+      "venue": "\"Jolie's Secret\" Speakeasy at Stage 12 West",
+      "address": "Stage 12 West, 12 W Main St, Mesa, AZ 85201, USA",
+      "city": "Phoenix",
+      "price": "$10",
+      "level": "",
+      "type": "social",
+      "organizer": "Joe Herrington & Drew Mitchell",
+      "dtstart": "2026-12-22",
+      "rrule": "FREQ=WEEKLY;BYDAY=TU"
+    },
+    {
+      "id": "g5e8gtd2o3o5q6lcdopdcv4b4g",
+      "title": "Westie Movement Lab at Nomads",
+      "description": "West Coast Swing Lessons! \n\nBeginner Lesson: 7:30pm\nIntermediate Lesson: 8pm\nSocial Dance: 9pm",
+      "startTime": "19:30",
+      "endTime": "00:00",
+      "venue": "Country Nomads",
+      "address": "Country Nomads, 835 E Southern Ave, Mesa, AZ 85204, USA",
+      "city": "Phoenix",
+      "price": "$15",
+      "level": "",
+      "type": "class",
+      "organizer": "Krista Young and Adrian Paez (Westie Movement Lab supporting)",
+      "dtstart": "2026-11-25",
+      "rrule": "FREQ=WEEKLY;BYDAY=WE"
     }
   ],
   "single": [
@@ -511,6 +535,70 @@
       "organizer": "The White Rabbit Society",
       "website": "https://whiterabbitwcs.com/",
       "date": "2027-01-23"
+    },
+    {
+      "id": "4dda2as4foq9fq7glh552cb0f4_20261224T020000Z",
+      "title": "CANCELLED (Studio Closed) – Invictus WCS Wednesdays",
+      "description": "Cancelled: Invictus Dancesport is closed for Worlds (no WCS class or social Dec 23), per the organizer.\n\nWest Coast Swing Lesson & Social Dance!\n\nLesson: 7:00 - 8:00pm with Burgundy Weathersbee\nSocial Dance: 8:00 - 10:00pm",
+      "startTime": "19:00",
+      "endTime": "22:00",
+      "venue": "Invictus Dancesport",
+      "address": "Invictus Dancesport, 1980 W River Rd Ste 140, Tucson, AZ 85704, USA",
+      "city": "Tucson",
+      "price": "$10 (organizer form) or $20 (studio page) — confirm before going",
+      "level": "",
+      "type": "social",
+      "organizer": "Invictus Dancesport",
+      "website": "https://invictusdancesport.com/group-classes",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "4dda2as4foq9fq7glh552cb0f4_20261231T020000Z",
+      "title": "CANCELLED (Studio Closed) – Invictus WCS Wednesdays",
+      "description": "Cancelled: Invictus Dancesport is closed for Worlds (no WCS class or social Dec 30), per the organizer.\n\nWest Coast Swing Lesson & Social Dance!\n\nLesson: 7:00 - 8:00pm with Burgundy Weathersbee\nSocial Dance: 8:00 - 10:00pm",
+      "startTime": "19:00",
+      "endTime": "22:00",
+      "venue": "Invictus Dancesport",
+      "address": "Invictus Dancesport, 1980 W River Rd Ste 140, Tucson, AZ 85704, USA",
+      "city": "Tucson",
+      "price": "$10 (organizer form) or $20 (studio page) — confirm before going",
+      "level": "",
+      "type": "social",
+      "organizer": "Invictus Dancesport",
+      "website": "https://invictusdancesport.com/group-classes",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "vgf3mk48us52lec3ijnar4qpc8_20261225T013000Z",
+      "title": "CANCELLED (Christmas Eve) – Scootin' Boots",
+      "description": "Cancelled: Scootin' Boots is closed Christmas Eve (Dec 24), per scootinboots.com.\n\nBeginner Lesson: 6:30 - 7:15pm\nBeyond the Basics Lesson: 7:15 - 8:00 PM\n\nOpen Dancing: 8:00 - 10:00 PM\nCombined dance with Traditional Country",
+      "startTime": "18:30",
+      "endTime": "22:00",
+      "venue": "Scootin' Boots Dance Hall, 515 N Stapley Dr, Mesa, AZ 85203, USA",
+      "address": "Scootin' Boots Dance Hall, 515 N Stapley Dr, Mesa, AZ 85203, USA",
+      "city": "Phoenix",
+      "price": "$10 per person",
+      "level": "",
+      "type": "social",
+      "organizer": "Scootin' Boots Dance Hall",
+      "website": "https://www.scootinboots.com/",
+      "date": "2026-12-24"
+    },
+    {
+      "id": "vgf3mk48us52lec3ijnar4qpc8_20270101T013000Z",
+      "title": "CANCELLED (New Year's Eve) – Scootin' Boots",
+      "description": "Cancelled: Scootin' Boots is closed New Year's Eve (Dec 31), per scootinboots.com.\n\nBeginner Lesson: 6:30 - 7:15pm\nBeyond the Basics Lesson: 7:15 - 8:00 PM\n\nOpen Dancing: 8:00 - 10:00 PM\nCombined dance with Traditional Country",
+      "startTime": "18:30",
+      "endTime": "22:00",
+      "venue": "Scootin' Boots Dance Hall, 515 N Stapley Dr, Mesa, AZ 85203, USA",
+      "address": "Scootin' Boots Dance Hall, 515 N Stapley Dr, Mesa, AZ 85203, USA",
+      "city": "Phoenix",
+      "price": "$10 per person",
+      "level": "",
+      "type": "social",
+      "organizer": "Scootin' Boots Dance Hall",
+      "website": "https://www.scootinboots.com/",
+      "date": "2026-12-31"
     }
   ]
 }
