@@ -103,23 +103,6 @@
       "rrule": "FREQ=MONTHLY;BYDAY=1FR,2FR,3FR,4FR"
     },
     {
-      "id": "0u2k76j8dckblk022ihkge5qs1",
-      "title": "Funday Monday",
-      "description": "West Coast Swing Lessons & Social Dance! \n\nBeginner Lesson: 7 - 7:45pm \nIntermediate Lesson: 7:45 - 8:30pm\n\nSocial Dance: 8:30 - 10pm",
-      "startTime": "19:00",
-      "endTime": "22:00",
-      "venue": "The Cove Swing Club",
-      "address": "2240 W Desert Cove Ave, Phoenix, AZ 85029, USA",
-      "city": "Phoenix",
-      "price": "$10 All Night",
-      "level": "",
-      "type": "social",
-      "organizer": "Tina French",
-      "website": "https://thecoveswingclub.com/#home",
-      "dtstart": "2026-03-30",
-      "rrule": "FREQ=WEEKLY;UNTIL=20261124T015959Z;BYDAY=MO"
-    },
-    {
       "id": "49l85qte6fc96ohmu6gal81ueu",
       "title": "Tucson Swing Dance Club",
       "description": "West Coast Swing Lesson & Social Dance! \n\nBeginner Lesson: 7:00 - 7:45pm \nIntermediate Lesson: 7:45pm - 8:30pm \n\nSocial Dance: 8:30 - 10:30pm\n\nSave money with a TSDC Membership!",
