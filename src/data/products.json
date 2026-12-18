@@ -2191,7 +2191,7 @@
         "size": "2XL",
         "color": "Antique Denim",
         "price": "35.00",
-        "inStock": true,
+        "inStock": false,
         "previewUrl": "https://images-api.printify.com/mockup/6a3dd89d29e5b8cbf30b158c/99989/96004/wrs-og-logo-back-crop.jpg?camera_label=front",
         "backPreviewUrl": "https://images-api.printify.com/mockup/6a3dd89d29e5b8cbf30b158c/99989/99665/wrs-og-logo-back-crop.jpg?camera_label=back"
       },
@@ -3065,7 +3065,7 @@
         "size": "2XL",
         "color": "Antique Denim",
         "price": "35.00",
-        "inStock": true,
+        "inStock": false,
         "previewUrl": "https://images-api.printify.com/mockup/6a234821afc612eee001b1d4/99989/96004/wrs-og-logo-front-crop.jpg?camera_label=front",
         "backPreviewUrl": "https://images-api.printify.com/mockup/6a234821afc612eee001b1d4/99989/99665/wrs-og-logo-front-crop.jpg?camera_label=back"
       },
@@ -18318,7 +18318,7 @@
         "size": "Kelly/ White/ Kelly",
         "color": "One size",
         "price": "25.00",
-        "inStock": true,
+        "inStock": false,
         "previewUrl": "https://images-api.printify.com/mockup/69f54244f208e8ff51041ac5/243676/109489/follow-the-white-rabbit-big-foam-trucker.jpg?camera_label=front"
       }
     ]
@@ -19386,7 +19386,7 @@
         "size": "Solid Dark Gray",
         "color": "M",
         "price": "30.53",
-        "inStock": false,
+        "inStock": true,
         "previewUrl": "https://images-api.printify.com/mockup/69f41786d289a2e3d000a234/19289/111806/wrs-rabbit-ticket-tank.jpg?camera_label=front-2",
         "backPreviewUrl": "https://images-api.printify.com/mockup/69f41786d289a2e3d000a234/19299/49/wrs-rabbit-ticket-tank.jpg?camera_label=back"
       },
@@ -19396,7 +19396,7 @@
         "size": "Solid Dark Gray",
         "color": "XL",
         "price": "30.53",
-        "inStock": false,
+        "inStock": true,
         "previewUrl": "https://images-api.printify.com/mockup/69f41786d289a2e3d000a234/19289/111806/wrs-rabbit-ticket-tank.jpg?camera_label=front-2",
         "backPreviewUrl": "https://images-api.printify.com/mockup/69f41786d289a2e3d000a234/19299/49/wrs-rabbit-ticket-tank.jpg?camera_label=back"
       },
@@ -19406,7 +19406,7 @@
         "size": "Solid Dark Gray",
         "color": "S",
         "price": "30.53",
-        "inStock": false,
+        "inStock": true,
         "previewUrl": "https://images-api.printify.com/mockup/69f41786d289a2e3d000a234/19289/111806/wrs-rabbit-ticket-tank.jpg?camera_label=front-2",
         "backPreviewUrl": "https://images-api.printify.com/mockup/69f41786d289a2e3d000a234/19299/49/wrs-rabbit-ticket-tank.jpg?camera_label=back"
       },
@@ -19416,7 +19416,7 @@
         "size": "Solid Dark Gray",
         "color": "L",
         "price": "30.53",
-        "inStock": false,
+        "inStock": true,
         "previewUrl": "https://images-api.printify.com/mockup/69f41786d289a2e3d000a234/19289/111806/wrs-rabbit-ticket-tank.jpg?camera_label=front-2",
         "backPreviewUrl": "https://images-api.printify.com/mockup/69f41786d289a2e3d000a234/19299/49/wrs-rabbit-ticket-tank.jpg?camera_label=back"
       },
@@ -19676,7 +19676,7 @@
         "size": "Solid Dark Gray",
         "color": "2XL",
         "price": "33.97",
-        "inStock": false,
+        "inStock": true,
         "previewUrl": "https://images-api.printify.com/mockup/69f41786d289a2e3d000a234/19289/111806/wrs-rabbit-ticket-tank.jpg?camera_label=front-2",
         "backPreviewUrl": "https://images-api.printify.com/mockup/69f41786d289a2e3d000a234/19299/49/wrs-rabbit-ticket-tank.jpg?camera_label=back"
       },
