@@ -53,22 +53,6 @@
       "rrule": "FREQ=WEEKLY;UNTIL=20261128T015959Z;BYDAY=FR"
     },
     {
-      "id": "t9662bvsi6bpshgmtsmfrl3hdg",
-      "title": "Westie Movement Lab - Nomad's",
-      "description": "West Coast Swing Lessons! \n\nBeginner Lesson: 7:30pm\nIntermediate Lesson: 8pm\nSocial Dance: 9pm",
-      "startTime": "19:30",
-      "endTime": "00:00",
-      "venue": "Country Nomads",
-      "address": "Country Nomads, 835 E Southern Ave, Mesa, AZ 85204, USA",
-      "city": "Phoenix",
-      "price": "$15",
-      "level": "",
-      "type": "class",
-      "organizer": "Gabe Sebastian",
-      "dtstart": "2026-08-05",
-      "rrule": "FREQ=WEEKLY;UNTIL=20261126T022959Z;BYDAY=WE"
-    },
-    {
       "id": "16fjk6ap6quka0705mbem7eeik",
       "title": "Funday Monday",
       "description": "West Coast Swing Lessons & Social Dance! \n\nBeginner Lesson: 7 - 7:45pm \nIntermediate Lesson: 7:45 - 8:30pm\n\nSocial Dance: 8:30 - 10pm",
@@ -155,40 +139,6 @@
       "website": "https://shallwedancephoenix.com/",
       "dtstart": "2026-11-25",
       "rrule": "FREQ=WEEKLY;BYDAY=WE"
-    },
-    {
-      "id": "5ack9ht4a7urs4kd1fhumfmqj2",
-      "title": "Scootin' Boots",
-      "description": "Beginner Lesson: 6:30 - 7:15pm\nBeyond the Basics Lesson: 7:15 - 8:00 PM\n\nOpen Dancing: 8:00 - 10:00 PM\nCombined dance with Traditional Country",
-      "startTime": "18:30",
-      "endTime": "21:00",
-      "venue": "Scootin' Boots Dance Hall, 515 N Stapley Dr, Mesa, AZ 85203, USA",
-      "address": "Scootin' Boots Dance Hall, 515 N Stapley Dr, Mesa, AZ 85203, USA",
-      "city": "Phoenix",
-      "price": "$10 per person",
-      "level": "",
-      "type": "social",
-      "organizer": "Scootin' Boots Dance Hall",
-      "website": "https://www.scootinboots.com/",
-      "dtstart": "2026-04-02",
-      "rrule": "FREQ=WEEKLY;UNTIL=20261127T012959Z;BYDAY=TH"
-    },
-    {
-      "id": "649t7rh3i8smbeneqb15m1scdu",
-      "title": "Competition Prep with Carrie ",
-      "description": "West Coast Swing Competition Prep with Carrie Lucas! \n\nDrills: 7 - 8pm\nMoney Moves: 8 - 9pm",
-      "startTime": "19:00",
-      "endTime": "21:00",
-      "venue": "NRG Ballroom",
-      "address": "NRG Ballroom, 931 E Elliot Rd # 101, Tempe, AZ 85284, USA",
-      "city": "Phoenix",
-      "price": "$20 for both classes",
-      "level": "",
-      "type": "class",
-      "organizer": "Carrie Lucas",
-      "website": "https://www.instagram.com/carrielynnelucas/",
-      "dtstart": "2026-04-02",
-      "rrule": "FREQ=WEEKLY;UNTIL=20261127T015959Z;BYDAY=TH"
     },
     {
       "id": "122gvbua6ihdl1lb2fg3am1ikf",
