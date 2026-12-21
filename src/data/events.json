@@ -36,23 +36,6 @@
       ]
     },
     {
-      "id": "2mtr8jp0aqdmb6t6ksd9iid577",
-      "title": "GPSDC FatCat Friday!",
-      "description": "West Coast Swing Lessons & Social! \n\nBeginner Lesson: 7 - 7:45pm\nIntermediate Lesson: 7:45 - 8:30pm \nSocial Dance: 8:30 - 11pm \n\nSave money with GPSDC Membership",
-      "startTime": "19:00",
-      "endTime": "23:00",
-      "venue": "Fatcat Ballroom",
-      "address": "Fatcat Ballroom - Phoenix Dance Studio, 3131 E Thunderbird Rd Suite #33, Phoenix, AZ 85032, USA",
-      "city": "Phoenix",
-      "price": "$15 All Night",
-      "level": "",
-      "type": "social",
-      "organizer": "Greater Phoenix Swing Dance Club",
-      "website": "https://greaterphoenixswingdanceclub.com/",
-      "dtstart": "2026-04-03",
-      "rrule": "FREQ=WEEKLY;UNTIL=20261128T015959Z;BYDAY=FR"
-    },
-    {
       "id": "16fjk6ap6quka0705mbem7eeik",
       "title": "Funday Monday",
       "description": "West Coast Swing Lessons & Social Dance! \n\nBeginner Lesson: 7 - 7:45pm \nIntermediate Lesson: 7:45 - 8:30pm\n\nSocial Dance: 8:30 - 10pm",
@@ -139,23 +122,6 @@
       "website": "https://shallwedancephoenix.com/",
       "dtstart": "2026-11-25",
       "rrule": "FREQ=WEEKLY;BYDAY=WE"
-    },
-    {
-      "id": "122gvbua6ihdl1lb2fg3am1ikf",
-      "title": "DCS Fridays!",
-      "description": "West Coast Swing Lessons & Social Dance! \n\nBeginner Lesson: 7 - 7:45pm\nIntermediate Lesson: 7:45 - 8:30pm\nSocial Dance: 8:30 - 11pm\n\n$10 for social only \nAll Stars+ Free Admission",
-      "startTime": "19:00",
-      "endTime": "23:00",
-      "venue": "NRG Ballroom",
-      "address": "NRG Ballroom, 931 E Elliot Rd # 101, Tempe, AZ 85284, USA",
-      "city": "Phoenix",
-      "price": "$15 for lessons & social",
-      "level": "",
-      "type": "social",
-      "organizer": "Mike Gadberry",
-      "website": "https://desertcityswing.com/",
-      "dtstart": "2026-04-03",
-      "rrule": "FREQ=WEEKLY;UNTIL=20261128T015959Z;BYDAY=FR"
     },
     {
       "id": "t1v4irk0s3b4te25vo64jg87oc",
