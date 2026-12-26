@@ -404,22 +404,6 @@
       "date": "2027-01-01"
     },
     {
-      "id": "41tbu6t7r7ng6hvodoe16kn8gs",
-      "title": "White Rabbit: 123",
-      "description": "Details TBA",
-      "startTime": "20:00",
-      "endTime": "01:00",
-      "venue": "Creative Dance Collective",
-      "address": "Creative Dance Collective, 2107 W Guadalupe Rd, Mesa, AZ 85202, USA",
-      "city": "Phoenix",
-      "price": "Free",
-      "level": "",
-      "type": "social",
-      "organizer": "The White Rabbit Society",
-      "website": "https://whiterabbitwcs.com/",
-      "date": "2027-01-23"
-    },
-    {
       "id": "4dda2as4foq9fq7glh552cb0f4_20261224T020000Z",
       "title": "CANCELLED (Studio Closed) – Invictus WCS Wednesdays",
       "description": "Cancelled: Invictus Dancesport is closed for Worlds (no WCS class or social Dec 23), per the organizer.\n\nWest Coast Swing Lesson & Social Dance!\n\nLesson: 7:00 - 8:00pm with Burgundy Weathersbee\nSocial Dance: 8:00 - 10:00pm",
@@ -482,6 +466,22 @@
       "organizer": "Scootin' Boots Dance Hall",
       "website": "https://www.scootinboots.com/",
       "date": "2026-12-31"
+    },
+    {
+      "id": "41tbu6t7r7ng6hvodoe16kn8gs",
+      "title": "White Rabbit: 123",
+      "description": "🐇 Follow the white rabbit.\n\nWhite Rabbit Society is back for 2027! Join us for White Rabbit 123, a night of West Coast Swing with our Arizona dance community.\n\n🗓️ Saturday, January 23, 2027\n🕗 8 PM\n📍 Creative Dance Collective, 2107 W Guadalupe Rd, Mesa, AZ 85202\n\n✨ First Hop: never danced West Coast Swing, or new to White Rabbit? Come early, say hi, and we'll help you find your feet. EveryBunny is welcome, no partner needed.\n\n🐰 Remember:\n🌟 If it glows, it won't say \"no\"\n💜 White Rabbit is a safe space for all\n🤐 No unsolicited feedback on the social floor\n🚫 Per the CDC liquor license, no outside alcohol is permitted.\n\nCome dance, reconnect, and wake up the new year with us. EveryBunny welcome! See you there! 💚\n\nFollow the white rabbit. – Nivens",
+      "startTime": "20:00",
+      "endTime": "01:00",
+      "venue": "Creative Dance Collective",
+      "address": "Creative Dance Collective, 2107 W Guadalupe Rd, Mesa, AZ 85202, USA",
+      "city": "Phoenix",
+      "price": "Free",
+      "level": "",
+      "type": "social",
+      "organizer": "The White Rabbit Society",
+      "website": "https://whiterabbitwcs.com/",
+      "date": "2027-01-23"
     }
   ]
 }
