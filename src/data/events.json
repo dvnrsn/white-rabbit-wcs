@@ -70,26 +70,6 @@
       "rrule": "FREQ=MONTHLY;BYDAY=1FR,2FR,3FR,4FR"
     },
     {
-      "id": "49l85qte6fc96ohmu6gal81ueu",
-      "title": "Tucson Swing Dance Club",
-      "description": "West Coast Swing Lesson & Social Dance! \n\nBeginner Lesson: 7:00 - 7:45pm \nIntermediate Lesson: 7:45pm - 8:30pm \n\nSocial Dance: 8:30 - 10:30pm\n\nSave money with a TSDC Membership!",
-      "startTime": "19:00",
-      "endTime": "22:30",
-      "venue": "Dream Dance",
-      "address": "Dream Dance, 405 E Wetmore Rd #125, Tucson, AZ 85705, USA",
-      "city": "Tucson",
-      "price": "$15 All Night",
-      "level": "",
-      "type": "social",
-      "organizer": "Tucson Swing Dance Club",
-      "website": "https://tsdc.net/",
-      "dtstart": "2026-04-02",
-      "rrule": "FREQ=WEEKLY;UNTIL=20261204T015959Z;BYDAY=TH",
-      "exdates": [
-        "2026-11-26"
-      ]
-    },
-    {
       "id": "c132hsct1ocf3f1lugqjq2hda0",
       "title": "Competitor's Master Class with Carrie",
       "description": "West Coast Swing Competitor's Master Class with Carrie Lucas!\n\nClass: 7:00pm (drills, combinations, and footwork)\nSocial Dance: 8:30 - 11:30pm\n\n$5 social only",
@@ -322,22 +302,6 @@
       "organizer": "Greater Phoenix Swing Dance Club",
       "website": "https://greaterphoenixswingdanceclub.com/",
       "date": "2026-12-06"
-    },
-    {
-      "id": "49l85qte6fc96ohmu6gal81ueu_20261127T020000Z",
-      "title": "CANCELLED (Thanksgiving) – Tucson Swing Dance Club",
-      "description": "Cancelled: TSDC and Dream Dance are closed Thanksgiving (Nov 26), per tsdc.net.\n\nWest Coast Swing Lesson & Social Dance! \n\nBeginner Lesson: 7:00 - 7:45pm \nIntermediate Lesson: 7:45pm - 8:30pm \n\nSocial Dance: 8:30 - 10:30pm\n\nSave money with a TSDC Membership!",
-      "startTime": "19:00",
-      "endTime": "22:30",
-      "venue": "Dream Dance",
-      "address": "Dream Dance, 405 E Wetmore Rd #125, Tucson, AZ 85705, USA",
-      "city": "Tucson",
-      "price": "$15 All Night",
-      "level": "",
-      "type": "social",
-      "organizer": "Tucson Swing Dance Club",
-      "website": "https://tsdc.net/",
-      "date": "2026-11-26"
     },
     {
       "id": "fmvjntrsb4dn4faa4g5jd21jtg_20261225T020000Z",
