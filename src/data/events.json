@@ -238,22 +238,6 @@
       "rrule": "FREQ=WEEKLY;BYDAY=TU"
     },
     {
-      "id": "4h43b778r1fq129q1qne10p3ao",
-      "title": "Westie Movement Lab at Jolie's Secret",
-      "description": "Let's cook in the Westie Movement Lab! \nWeekly WCS Social Dance at \"Jolie's Secret\" (Stage 12 West, Mesa).\n\n7:00 pm - Beginner/Intermediate Lesson ($10)\n8:00 pm - Spotlight Practice (Free with paid entry)\n8:30 pm - Social ($10)\n($15 for both - Cash/Zelle/Venmo) \n\nHappy Hour 8:00-9:00pm",
-      "startTime": "19:00",
-      "endTime": "00:00",
-      "venue": "\"Jolie's Secret\" Speakeasy at Stage 12 West",
-      "address": "Stage 12 West, 12 W Main St, Mesa, AZ 85201, USA",
-      "city": "Phoenix",
-      "price": "$10",
-      "level": "",
-      "type": "social",
-      "organizer": "Joe Herrington & Drew Mitchell",
-      "dtstart": "2026-12-22",
-      "rrule": "FREQ=WEEKLY;BYDAY=TU"
-    },
-    {
       "id": "g5e8gtd2o3o5q6lcdopdcv4b4g",
       "title": "Westie Movement Lab at Nomads",
       "description": "West Coast Swing Lessons! \n\nBeginner Lesson: 7:30pm\nIntermediate Lesson: 8pm\nSocial Dance: 9pm",
@@ -268,6 +252,25 @@
       "organizer": "Krista Young and Adrian Paez (Westie Movement Lab supporting)",
       "dtstart": "2026-11-25",
       "rrule": "FREQ=WEEKLY;BYDAY=WE"
+    },
+    {
+      "id": "4h43b778r1fq129q1qne10p3ao",
+      "title": "Westie Movement Lab at Jolie's Secret",
+      "description": "Let's cook in the Westie Movement Lab! \nWeekly WCS Social Dance at \"Jolie's Secret\" (Stage 12 West, Mesa).\n\n7:00 pm - Beginner/Intermediate Lesson ($10)\n8:00 pm - Spotlight Practice (Free with paid entry)\n8:30 pm - Social ($10)\n($15 for both - Cash/Zelle/Venmo) \n\nHappy Hour 8:00-9:00pm",
+      "startTime": "19:00",
+      "endTime": "00:00",
+      "venue": "\"Jolie's Secret\" Speakeasy at Stage 12 West",
+      "address": "Stage 12 West, 12 W Main St, Mesa, AZ 85201, USA",
+      "city": "Phoenix",
+      "price": "$10",
+      "level": "",
+      "type": "social",
+      "organizer": "Joe Herrington & Drew Mitchell",
+      "dtstart": "2026-12-22",
+      "rrule": "FREQ=WEEKLY;UNTIL=20261230T020000Z;BYDAY=TU",
+      "exdates": [
+        "2026-12-29"
+      ]
     }
   ],
   "single": [
@@ -446,6 +449,21 @@
       "organizer": "The White Rabbit Society",
       "website": "https://whiterabbitwcs.com/",
       "date": "2027-01-23"
+    },
+    {
+      "id": "4h43b778r1fq129q1qne10p3ao_20261230T020000Z",
+      "title": "CANCELLED (Night Off) – Westie Movement Lab at Jolie's Secret",
+      "description": "Cancelled: No Westie Movement Lab Tuesday night on Dec 29; Tuesday nights at Jolie's Secret are coming to an end while WML looks for its next Tuesday home, per the organizer.\n\nLet's cook in the Westie Movement Lab! \nWeekly WCS Social Dance at \"Jolie's Secret\" (Stage 12 West, Mesa).\n\n7:00 pm - Beginner/Intermediate Lesson ($10)\n8:00 pm - Spotlight Practice (Free with paid entry)\n8:30 pm - Social ($10)\n($15 for both - Cash/Zelle/Venmo) \n\nHappy Hour 8:00-9:00pm",
+      "startTime": "19:00",
+      "endTime": "00:00",
+      "venue": "\"Jolie's Secret\" Speakeasy at Stage 12 West",
+      "address": "Stage 12 West, 12 W Main St, Mesa, AZ 85201, USA",
+      "city": "Phoenix",
+      "price": "$10",
+      "level": "",
+      "type": "social",
+      "organizer": "Joe Herrington & Drew Mitchell",
+      "date": "2026-12-29"
     }
   ]
 }
