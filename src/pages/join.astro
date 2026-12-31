@@ -1,0 +1,90 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout
+  title="Join the Pocket Watch list - White Rabbit Society"
+  description="Join the White Rabbit Society email list for event notes from Nivens."
+>
+  <main class="join-page">
+    <h1>Join the Pocket Watch list</h1>
+    <p>Heeeey, bunnies. Leave your email and Nivens will send White Rabbit Society event notes. EveryBunny welcome.</p>
+    <form id="wrs-signup-form" action="/api/subscribe" method="post">
+      <label>Name <input name="name" type="text" autocomplete="name" maxlength="80" /></label>
+      <label>Email <input name="email" type="email" autocomplete="email" required maxlength="120" /></label>
+      <label class="wrs-hp" aria-hidden="true">Leave blank <input name="website" type="text" tabindex="-1" autocomplete="off" /></label>
+      <button type="submit">Join the list</button>
+      <p id="wrs-signup-status" role="status"></p>
+    </form>
+  </main>
+</Layout>
+
+<style>
+  .join-page {
+    max-width: 36rem;
+    margin: 3rem auto;
+    padding: 0 1.25rem 4rem;
+  }
+  form {
+    display: grid;
+    gap: 0.8rem;
+    margin-top: 1.25rem;
+  }
+  label {
+    display: grid;
+    gap: 0.3rem;
+  }
+  input {
+    padding: 0.6rem 0.7rem;
+    border-radius: 6px;
+    border: 1px solid #3a3a3a;
+    background: #111;
+    color: #f4f4f4;
+  }
+  button {
+    justify-self: start;
+    padding: 0.65rem 1rem;
+    border: 0;
+    border-radius: 6px;
+    background: #1f8a45;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .wrs-hp {
+    position: absolute;
+    left: -10000px;
+  }
+</style>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>("#wrs-signup-form");
+  const status = document.getElementById("wrs-signup-status");
+  const params = new URLSearchParams(location.search);
+  if (status && params.get("joined") === "1") status.textContent = "You're on the list. See you on the floor.";
+  if (status && params.get("error") === "limit") status.textContent = "Too many signup attempts. Please try again later.";
+  else if (status && params.has("error")) status.textContent = "Could not complete signup. Please check your email and try again.";
+  form?.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    if (!status) return;
+    const button = form.querySelector<HTMLButtonElement>('button[type="submit"]');
+    if (button) button.disabled = true;
+    status.textContent = "Saving...";
+    try {
+      const res = await fetch("/api/subscribe", {
+        method: "POST",
+        headers: { accept: "application/json" },
+        body: new FormData(form),
+      });
+      const json = await res.json().catch(() => ({ ok: false }));
+      status.textContent = json.ok
+        ? "You're on the list. See you on the floor."
+        : (json.error || "Something went wrong. Please try again.");
+      if (json.ok) form.reset();
+    } catch {
+      status.textContent = "Something went wrong. Please try again.";
+    } finally {
+      if (button) button.disabled = false;
+    }
+  });
+</script>

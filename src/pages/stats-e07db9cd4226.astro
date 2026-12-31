@@ -1,0 +1,176 @@
+---
+import { env as cfEnv } from "cloudflare:workers";
+
+export const prerender = false;
+
+type Hit = { at: string; path: string; referrer: string; campaign: string; source: string; medium: string };
+type Subscriber = { email: string; name: string; at: string };
+type KV = {
+  get: (k: string) => Promise<string | null>;
+  list: (o?: { prefix?: string; cursor?: string; limit?: number }) => Promise<{
+    keys: { name: string; metadata?: unknown }[];
+    list_complete: boolean;
+    cursor?: string;
+  }>;
+};
+
+// Only the hash is stored in this public repository.
+const ACCESS_HASH = "29b7dc582b2c00a257dae14dc1c4cc51d5acad1774ffdd3daf3174e9e3f67a6e";
+
+async function authorized(key: string): Promise<boolean> {
+  if (!key || key.length > 256) return false;
+  const digest = new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(key)));
+  const hex = Array.from(digest, (b) => b.toString(16).padStart(2, "0")).join("");
+  let diff = 0;
+  for (let i = 0; i < ACCESS_HASH.length; i++) diff |= hex.charCodeAt(i) ^ ACCESS_HASH.charCodeAt(i);
+  return diff === 0;
+}
+
+function esc(value: unknown): string {
+  return String(value ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+}
+
+function csvCell(value: unknown): string {
+  let text = String(value ?? "");
+  if (/^[\s]*[=+@-]/.test(text) || /^[\t\r\n]/.test(text)) text = "'" + text;
+  return '"' + text.replace(/"/g, '""') + '"';
+}
+
+const headers = {
+  "content-type": "text/html; charset=utf-8",
+  "cache-control": "private, no-store, max-age=0",
+  "x-robots-tag": "noindex, nofollow, noarchive",
+  "referrer-policy": "no-referrer",
+  "x-content-type-options": "nosniff",
+  "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'",
+};
+
+function page(content: string, status = 200): Response {
+  return new Response(`<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive"><meta name="referrer" content="no-referrer">
+<title>White Rabbit Society private stats</title>
+<style>body{font-family:Arial,sans-serif;background:#111;color:#f2f2f2;max-width:60rem;margin:2rem auto;padding:0 1rem}table{width:100%;border-collapse:collapse;margin-bottom:2rem}th,td{text-align:left;padding:.5rem;border-bottom:1px solid #444;overflow-wrap:anywhere}input,button{font:inherit;padding:.6rem;margin:.25rem}.actions{display:flex;gap:1rem;flex-wrap:wrap}</style>
+</head><body><h1>White Rabbit Society private stats</h1>${content}</body></html>`, { status, headers });
+}
+
+function login(message = "", status = 200): Response {
+  return page(`<p>${esc(message)}</p><form method="post"><label>Access key <input type="password" name="key" required autocomplete="current-password"></label><button type="submit">View stats</button></form>`, status);
+}
+
+if (Astro.request.method !== "POST") {
+  return login();
+}
+
+const request = Astro.request;
+const origin = request.headers.get("origin");
+let key = "";
+let format = "";
+try {
+  const text = await request.text();
+  if (text.length > 4096) return login("Invalid request.", 400);
+  const form = new URLSearchParams(text);
+  key = form.get("key") || "";
+  format = form.get("format") || "";
+} catch {
+  return login("Invalid request.", 400);
+}
+
+if (origin && origin !== "null" && origin !== new URL(request.url).origin) {
+  return login("Invalid request origin.", 403);
+}
+if (!(await authorized(key))) {
+  return login("Incorrect access key.", 401);
+}
+
+const store = (cfEnv as any).SESSION as KV | undefined;
+if (!store) return page("<p>Storage is unavailable.</p>", 503);
+
+const hits: Hit[] = [];
+const subscribers: Subscriber[] = [];
+let truncated = false;
+
+try {
+  let cursor: string | undefined;
+  do {
+    const result = await store.list({ prefix: "analytics:hit:", cursor, limit: 1000 });
+    for (const item of result.keys) {
+      if (item.metadata && typeof item.metadata === "object") hits.push(item.metadata as Hit);
+      else {
+        if (hits.length >= 500) { truncated = true; break; }
+        const raw = await store.get(item.name);
+        if (raw) hits.push(JSON.parse(raw) as Hit);
+      }
+    }
+    cursor = result.list_complete ? undefined : result.cursor;
+  } while (cursor && hits.length < 20000);
+  if (cursor) truncated = true;
+
+  let subCursor: string | undefined;
+  do {
+    const result = await store.list({ prefix: "list:sub:", cursor: subCursor, limit: 1000 });
+    for (const item of result.keys) {
+      if (item.metadata && typeof item.metadata === "object") {
+        subscribers.push(item.metadata as Subscriber);
+      } else if (fallbackReads < 400) {
+        fallbackReads++;
+        const raw = await store.get(item.name);
+        if (raw) subscribers.push(JSON.parse(raw) as Subscriber);
+      } else {
+        truncated = true;
+      }
+    }
+    subCursor = result.list_complete ? undefined : result.cursor;
+  } while (subCursor && subscribers.length < 20000);
+  if (subCursor) truncated = true;
+} catch {
+  return page("<p>Could not load stored data. Please try again later.</p>", 503);
+}
+
+subscribers.sort((a, b) => a.at.localeCompare(b.at));
+
+if (format === "csv") {
+  if (truncated) return page("<p>The list is too large for a complete export. No partial CSV was downloaded.</p>", 503);
+  const rows = [
+    ["Submitted On", "Email Address", "Name"],
+    ...subscribers.map((s) => [s.at, s.email, s.name]),
+  ];
+  return new Response("\uFEFF" + rows.map((row) => row.map(csvCell).join(",")).join("\r\n") + "\r\n", {
+    headers: {
+      ...headers,
+      "content-type": "text/csv; charset=utf-8",
+      "content-disposition": 'attachment; filename="white-rabbit-subscribers.csv"',
+    },
+  });
+}
+
+const pages = new Map<string, number>();
+const campaigns = new Map<string, number>();
+const referrers = new Map<string, number>();
+function add(map: Map<string, number>, name: string) {
+  map.set(name, (map.get(name) || 0) + 1);
+}
+for (const h of hits) {
+  add(pages, h.path);
+  if (h.campaign) add(campaigns, [h.campaign, h.source || "(no source)", h.medium || "(no medium)"].join(" / "));
+  if (h.referrer) add(referrers, h.referrer);
+}
+function table(title: string, data: Map<string, number>): string {
+  const rows = [...data.entries()].sort((a, b) => b[1] - a[1]);
+  return `<h2>${esc(title)}</h2><table><thead><tr><th>Name</th><th>Visits</th></tr></thead><tbody>`
+    + (rows.map(([name, count]) => `<tr><td>${esc(name)}</td><td>${count}</td></tr>`).join("") || '<tr><td>None yet</td><td>0</td></tr>')
+    + "</tbody></table>";
+}
+
+return page(
+  (truncated ? "<p>Some results are omitted because there is more data than this page can display.</p>" : "")
+  + `<p>Total recorded visits (last 180 days): ${hits.length}</p>`
+  + `<p>Subscribers: ${subscribers.length}</p><form method="post"><input type="hidden" name="key" value="${esc(key)}"><button name="format" value="csv">Download subscribers CSV</button></form>`
+  + table("Campaigns / source / medium", campaigns)
+  + table("Pages", pages)
+  + table("Referrers", referrers)
+  + "<h2>Email subscribers</h2><table><thead><tr><th>Subscribed</th><th>Email</th><th>Name</th></tr></thead><tbody>"
+  + (subscribers.map((s) => `<tr><td>${esc(s.at)}</td><td>${esc(s.email)}</td><td>${esc(s.name)}</td></tr>`).join("") || '<tr><td colspan="3">No subscribers yet</td></tr>')
+  + "</tbody></table>"
+);
+---

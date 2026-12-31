@@ -162,11 +162,31 @@ const schema = generateEventListSchema(upcomingEvents);
         </div>
       )}
       </div> <!-- /list-view -->
+
+      <section class="events-section wrs-signup" id="join">
+        <h2 class="section-title">Join the Pocket Watch list</h2>
+        <p>Get White Rabbit Society event notes from Nivens. EveryBunny welcome.</p>
+        <form id="wrs-signup-form" action="/api/subscribe" method="post">
+          <label>Name <input name="name" type="text" autocomplete="name" maxlength="80" /></label>
+          <label>Email <input name="email" type="email" autocomplete="email" required maxlength="120" /></label>
+          <label class="wrs-hp" aria-hidden="true">Leave blank <input name="website" type="text" tabindex="-1" autocomplete="off" /></label>
+          <button type="submit">Join the list</button>
+          <p id="wrs-signup-status" role="status"></p>
+        </form>
+      </section>
+
     </div>
   </main>
 </Layout>
 
 <style>
+  .wrs-signup { margin-top: 2.5rem; }
+  .wrs-signup form { display: grid; gap: 0.75rem; max-width: 28rem; margin-top: 0.8rem; }
+  .wrs-signup label { display: grid; gap: 0.25rem; }
+  .wrs-signup input { padding: 0.55rem 0.7rem; border-radius: 6px; }
+  .wrs-signup button { justify-self: start; padding: 0.6rem 1rem; border: 0; border-radius: 6px; background: #1f8a45; color: white; font-weight: 700; cursor: pointer; }
+  .wrs-signup .wrs-hp { position: absolute; left: -10000px; }
+
   .events-page {
   }
 
@@ -636,4 +656,34 @@ const schema = generateEventListSchema(upcomingEvents);
 
   // Restore filters on page load
   restoreFilters();
+</script>
+
+
+<script>
+  const form = document.querySelector<HTMLFormElement>("#wrs-signup-form");
+  const status = document.getElementById("wrs-signup-status");
+  
+  form?.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    if (!status) return;
+    const button = form.querySelector<HTMLButtonElement>('button[type="submit"]');
+    if (button) button.disabled = true;
+    status.textContent = "Saving...";
+    try {
+      const res = await fetch("/api/subscribe", {
+        method: "POST",
+        headers: { accept: "application/json" },
+        body: new FormData(form),
+      });
+      const json = await res.json().catch(() => ({ ok: false }));
+      status.textContent = json.ok
+        ? "You're on the list. See you on the floor."
+        : (json.error || "Something went wrong. Please try again.");
+      if (json.ok) form.reset();
+    } catch {
+      status.textContent = "Something went wrong. Please try again.";
+    } finally {
+      if (button) button.disabled = false;
+    }
+  });
 </script>
