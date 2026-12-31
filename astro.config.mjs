@@ -12,7 +12,7 @@ export default defineConfig({
   output: "static",
   adapter: cloudflare({ imageService: "passthrough" }),
   site: "https://whiterabbitwcs.com",
-  integrations: [sitemap(), keystatic(), react()],
+  integrations: [sitemap({ filter: (page) => !new URL(page).pathname.startsWith('/stats-') }), keystatic(), react()],
   vite: {
     ssr: {
       noExternal: ["rrule"],
