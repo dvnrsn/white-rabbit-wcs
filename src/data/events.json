@@ -435,22 +435,6 @@
       "date": "2026-12-31"
     },
     {
-      "id": "41tbu6t7r7ng6hvodoe16kn8gs",
-      "title": "White Rabbit: 123",
-      "description": "🐇 Follow the white rabbit.\n\nWhite Rabbit Society is back for 2027! Join us for White Rabbit 123, a night of West Coast Swing with our Arizona dance community.\n\n🗓️ Saturday, January 23, 2027\n🕗 8 PM\n📍 Creative Dance Collective, 2107 W Guadalupe Rd, Mesa, AZ 85202\n\n✨ First Hop: never danced West Coast Swing, or new to White Rabbit? Come early, say hi, and we'll help you find your feet. EveryBunny is welcome, no partner needed.\n\n🐰 Remember:\n🌟 If it glows, it won't say \"no\"\n💜 White Rabbit is a safe space for all\n🤐 No unsolicited feedback on the social floor\n🚫 Per the CDC liquor license, no outside alcohol is permitted.\n\nCome dance, reconnect, and wake up the new year with us. EveryBunny welcome! See you there! 💚\n\nFollow the white rabbit. – Nivens",
-      "startTime": "20:00",
-      "endTime": "01:00",
-      "venue": "Creative Dance Collective",
-      "address": "Creative Dance Collective, 2107 W Guadalupe Rd, Mesa, AZ 85202, USA",
-      "city": "Phoenix",
-      "price": "Free",
-      "level": "",
-      "type": "social",
-      "organizer": "The White Rabbit Society",
-      "website": "https://whiterabbitwcs.com/",
-      "date": "2027-01-23"
-    },
-    {
       "id": "4h43b778r1fq129q1qne10p3ao_20261230T020000Z",
       "title": "CANCELLED (Night Off) – Westie Movement Lab at Jolie's Secret",
       "description": "Cancelled: No Westie Movement Lab Tuesday night on Dec 29; Tuesday nights at Jolie's Secret are coming to an end while WML looks for its next Tuesday home, per the organizer.\n\nLet's cook in the Westie Movement Lab! \nWeekly WCS Social Dance at \"Jolie's Secret\" (Stage 12 West, Mesa).\n\n7:00 pm - Beginner/Intermediate Lesson ($10)\n8:00 pm - Spotlight Practice (Free with paid entry)\n8:30 pm - Social ($10)\n($15 for both - Cash/Zelle/Venmo) \n\nHappy Hour 8:00-9:00pm",
@@ -464,6 +448,22 @@
       "type": "social",
       "organizer": "Joe Herrington & Drew Mitchell",
       "date": "2026-12-29"
+    },
+    {
+      "id": "41tbu6t7r7ng6hvodoe16kn8gs",
+      "title": "White Rabbit: 123",
+      "description": "🐇 Follow the white rabbit.\n\nWhite Rabbit Society is back for 2027! Join us for White Rabbit 123, a night of West Coast Swing with our Arizona dance community.\n\n🗓️ Saturday, January 23, 2027\n🕗 8 PM\n📍 Creative Dance Collective, 2107 W Guadalupe Rd, Mesa, AZ 85202\n\n✨ First Hop: never danced West Coast Swing, or new to White Rabbit? Come early, say hi, and we'll help you find your feet. EveryBunny is welcome, no partner needed.\n\n🐰 Remember:\n🌟 If it glows, it won't say \"no\"\n💜 White Rabbit is a safe space for all\n🤐 No unsolicited feedback on the social floor\n🚫 Per the CDC liquor license, no outside alcohol is permitted.\n\nCome dance, reconnect, and wake up the new year with us. EveryBunny welcome! See you there! 💚\n\nFollow the white rabbit. – Nivens",
+      "startTime": "20:00",
+      "endTime": "01:00",
+      "venue": "Creative Dance Collective",
+      "address": "Creative Dance Collective, 2107 W Guadalupe Rd, Mesa, AZ 85202, USA",
+      "city": "Phoenix",
+      "price": "$15",
+      "level": "",
+      "type": "social",
+      "organizer": "The White Rabbit Society",
+      "website": "https://whiterabbitwcs.com/",
+      "date": "2027-01-23"
     }
   ]
 }
